@@ -2,8 +2,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: paperless-ngx\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-07-31 16:14+0000\n"
-"PO-Revision-Date: 2026-07-31 16:15\n"
+"POT-Creation-Date: 2026-08-10 02:25+0000\n"
+"PO-Revision-Date: 2026-08-11 00:29\n"
 "Last-Translator: \n"
 "Language-Team: Turkish\n"
 "Language: tr_TR\n"
@@ -21,39 +21,39 @@ msgstr ""
 msgid "Documents"
 msgstr "Belgeler"
 
-#: documents/filters.py:472
+#: documents/filters.py:471
 msgid "Value must be valid JSON."
 msgstr "Değer geçerli bir JSON olmalıdır."
 
-#: documents/filters.py:491
+#: documents/filters.py:490
 msgid "Invalid custom field query expression"
 msgstr "Geçersiz özel alan sorgu ifadesi"
 
-#: documents/filters.py:501
+#: documents/filters.py:500
 msgid "Invalid expression list. Must be nonempty."
 msgstr "Geçersiz ifade listesi. Boş olmamalıdır."
 
-#: documents/filters.py:522
+#: documents/filters.py:521
 msgid "Invalid logical operator {op!r}"
 msgstr "Geçersiz mantıksal işleç {op!r}"
 
-#: documents/filters.py:536
+#: documents/filters.py:535
 msgid "Maximum number of query conditions exceeded."
 msgstr "En çok sorgu koşulu sayısı aşıldı."
 
-#: documents/filters.py:600
+#: documents/filters.py:599
 msgid "{name!r} is not a valid custom field."
 msgstr "{name!r} geçerli bir özel alan değil."
 
-#: documents/filters.py:637
+#: documents/filters.py:636
 msgid "{data_type} does not support query expr {expr!r}."
 msgstr "{data_type}, {expr!r} sorgu ifadesini desteklemiyor."
 
-#: documents/filters.py:752 documents/models.py:136
+#: documents/filters.py:755 documents/models.py:136
 msgid "Maximum nesting depth exceeded."
 msgstr "En çok iç içe geçme izni aşıldı."
 
-#: documents/filters.py:1094
+#: documents/filters.py:1079
 msgid "Custom field not found"
 msgstr "Özel alan bulunamadı"
 
@@ -249,23 +249,23 @@ msgstr "Bu belgenin fiziksel belge arşivinizdeki konumu."
 
 #: documents/models.py:319
 msgid "root document for this version"
-msgstr ""
+msgstr "bu versiyon için ana doküman"
 
 #: documents/models.py:323
 msgid "version index"
-msgstr ""
+msgstr "sürüm dizini"
 
 #: documents/models.py:327
 msgid "Index of this version within the root document."
-msgstr ""
+msgstr "Bu sürümün dizini kök dosya içerisinde"
 
 #: documents/models.py:331
 msgid "version label"
-msgstr ""
+msgstr "sürüm etiketi"
 
 #: documents/models.py:335
 msgid "Optional short label for a document version."
-msgstr ""
+msgstr "Doküman versiyonu için etiket, tercihe bağlı."
 
 #: documents/models.py:340 documents/models.py:851 documents/models.py:905
 #: documents/models.py:1892
@@ -310,7 +310,7 @@ msgstr "Muhatap"
 
 #: documents/models.py:533
 msgid "Document Type"
-msgstr "Döküman Türü"
+msgstr "Doküman Türü"
 
 #: documents/models.py:534
 msgid "Storage Path"
@@ -426,11 +426,11 @@ msgstr "bu tarihten sonra eklendi"
 
 #: documents/models.py:599
 msgid "modified before"
-msgstr "bu tarihten önce değiştirldi"
+msgstr "bu tarihten önce değiştirildi"
 
 #: documents/models.py:600
 msgid "modified after"
-msgstr "bu tarihten sonra değiştirldi"
+msgstr "bu tarihten sonra değiştirildi"
 
 #: documents/models.py:601
 msgid "does not have tag"
@@ -554,15 +554,15 @@ msgstr "şundan eklendi"
 
 #: documents/models.py:631
 msgid "mime type is"
-msgstr "MIME türü şu"
+msgstr "dosya türü"
 
 #: documents/models.py:632
 msgid "simple title search"
-msgstr ""
+msgstr "basit başlık araması"
 
 #: documents/models.py:633
 msgid "simple text search"
-msgstr ""
+msgstr "basit metin araması"
 
 #: documents/models.py:643
 msgid "rule type"
@@ -582,23 +582,23 @@ msgstr "süzgeç kuralları"
 
 #: documents/models.py:679 documents/models.py:934
 msgid "Pending"
-msgstr ""
+msgstr "Bekleniyor"
 
 #: documents/models.py:680 documents/models.py:757
 msgid "Started"
-msgstr ""
+msgstr "Başladı"
 
 #: documents/models.py:681
 msgid "Success"
-msgstr ""
+msgstr "Başarılı"
 
 #: documents/models.py:682
 msgid "Failure"
-msgstr ""
+msgstr "Başarısız"
 
 #: documents/models.py:683
 msgid "Revoked"
-msgstr ""
+msgstr "İptal Edildi"
 
 #: documents/models.py:686
 msgid "Consume File"
@@ -610,11 +610,11 @@ msgstr "Eğitim Sınıflandırıcısı"
 
 #: documents/models.py:688
 msgid "Sanity Check"
-msgstr ""
+msgstr "Tutarlılık Denetimi"
 
 #: documents/models.py:689
 msgid "Index Optimize"
-msgstr "İndeksleri Optimize Et"
+msgstr "Dizin Optimizasyonu"
 
 #: documents/models.py:690 documents/models.py:1282
 msgid "Mail Fetch"
@@ -622,31 +622,31 @@ msgstr "Posta Yükle"
 
 #: documents/models.py:691
 msgid "LLM Index"
-msgstr ""
+msgstr "LLM Dizini"
 
 #: documents/models.py:692
 msgid "Empty Trash"
-msgstr ""
+msgstr "Çöp Kutusunu Boşalt"
 
 #: documents/models.py:693
 msgid "Check Workflows"
-msgstr ""
+msgstr "İş akışlarını kontrol et"
 
 #: documents/models.py:694
 msgid "Bulk Update"
-msgstr ""
+msgstr "Toplu güncelle"
 
 #: documents/models.py:695
 msgid "Reprocess Document"
-msgstr ""
+msgstr "Dokümanı yeniden işle"
 
 #: documents/models.py:696
 msgid "Build Share Link"
-msgstr ""
+msgstr "Paylaşma linki oluştur"
 
 #: documents/models.py:697
 msgid "Bulk Delete"
-msgstr ""
+msgstr "Toplu sil"
 
 #: documents/models.py:706 documents/models.py:1277
 msgid "Scheduled"
@@ -658,23 +658,23 @@ msgstr "Web Arayüzü"
 
 #: documents/models.py:708
 msgid "API Upload"
-msgstr ""
+msgstr "API yükleme"
 
 #: documents/models.py:709
 msgid "Folder Consume"
-msgstr ""
+msgstr "Dosya tüketme"
 
 #: documents/models.py:710
 msgid "Email Consume"
-msgstr ""
+msgstr "E posta tüketme"
 
 #: documents/models.py:711
 msgid "System"
-msgstr ""
+msgstr "Sistem"
 
 #: documents/models.py:712
 msgid "Manual"
-msgstr ""
+msgstr "Elle"
 
 #: documents/models.py:718
 msgid "Task ID"
@@ -682,7 +682,7 @@ msgstr "Görev Kimliği"
 
 #: documents/models.py:719
 msgid "Celery task ID"
-msgstr ""
+msgstr "Celery görev numarası"
 
 #: documents/models.py:725
 msgid "Task Type"
@@ -690,47 +690,47 @@ msgstr "Görev Tipi"
 
 #: documents/models.py:726
 msgid "The kind of work being performed"
-msgstr ""
+msgstr "Gerçekleştirilen iş türü"
 
 #: documents/models.py:733
 msgid "Trigger Source"
-msgstr ""
+msgstr "Başlama kaynağı"
 
 #: documents/models.py:734
 msgid "What initiated this task"
-msgstr ""
+msgstr "Bu görevi başlatan"
 
 #: documents/models.py:743
 msgid "Status"
-msgstr ""
+msgstr "Durum"
 
 #: documents/models.py:763
 msgid "Completed"
-msgstr ""
+msgstr "Tamamlandı"
 
 #: documents/models.py:771
 msgid "Duration (seconds)"
-msgstr ""
+msgstr "Süre (saniye)"
 
 #: documents/models.py:772
 msgid "Elapsed time from start to completion"
-msgstr ""
+msgstr "Başlama zamanından itibaren geçen süre"
 
 #: documents/models.py:778
 msgid "Wait Time (seconds)"
-msgstr ""
+msgstr "Bekleme süresi (saniye)"
 
 #: documents/models.py:779
 msgid "Time from task creation to worker pickup"
-msgstr ""
+msgstr "Görev oluşturmadan işleme almaya kadar geçen süre"
 
 #: documents/models.py:786
 msgid "Input Data"
-msgstr ""
+msgstr "Giriş Verileri"
 
 #: documents/models.py:787
 msgid "Structured input parameters for the task"
-msgstr ""
+msgstr "Görev için yapılandırılmış girdi parametreleri"
 
 #: documents/models.py:793
 msgid "Result Data"
@@ -738,7 +738,7 @@ msgstr "Sonuç Verisi"
 
 #: documents/models.py:794
 msgid "Structured result data from task execution"
-msgstr ""
+msgstr "Görev işlemesinden yapılandırılmış sonuç verisi"
 
 #: documents/models.py:800
 msgid "Acknowledged"
@@ -746,15 +746,15 @@ msgstr "Onaylandı"
 
 #: documents/models.py:805
 msgid "Task"
-msgstr ""
+msgstr "Görev"
 
 #: documents/models.py:806
 msgid "Tasks"
-msgstr ""
+msgstr "Görevler"
 
 #: documents/models.py:836
 msgid "Note for the document"
-msgstr "Belge için olan not"
+msgstr "Belge için not"
 
 #: documents/models.py:860
 msgid "user"
@@ -794,44 +794,44 @@ msgstr "bağlantıları paylaş"
 
 #: documents/models.py:935
 msgid "Processing"
-msgstr ""
+msgstr "İşleniyor"
 
 #: documents/models.py:936
 msgid "Ready"
-msgstr ""
+msgstr "Hazır"
 
 #: documents/models.py:937
 msgid "Failed"
-msgstr ""
+msgstr "Başarısız"
 
 #: documents/models.py:984
 msgid "size (bytes)"
-msgstr ""
+msgstr "boyut (bayt)"
 
 #: documents/models.py:990
 msgid "last error"
-msgstr ""
+msgstr "son hata"
 
 #: documents/models.py:997
 msgid "file path"
-msgstr ""
+msgstr "dosya konumu"
 
 #: documents/models.py:1003
 msgid "built at"
-msgstr ""
+msgstr "oluşturulma zamanı"
 
 #: documents/models.py:1016
 msgid "share link bundle"
-msgstr ""
+msgstr "link paketini paylaş"
 
 #: documents/models.py:1017
 msgid "share link bundles"
-msgstr ""
+msgstr "link paketlerini paylaş"
 
 #: documents/models.py:1020
 #, python-format
 msgid "Share link bundle %(slug)s"
-msgstr ""
+msgstr "Link paketi %(slug)slarını paylaş"
 
 #: documents/models.py:1056
 msgid "String"
@@ -919,7 +919,7 @@ msgstr "İşlenecek Klasör"
 
 #: documents/models.py:1281
 msgid "Api Upload"
-msgstr "API yükle"
+msgstr "Api yüklemesi"
 
 #: documents/models.py:1288
 msgid "Modified"
@@ -939,15 +939,15 @@ msgstr "filtre yolu"
 
 #: documents/models.py:1309
 msgid "Only consume documents with a path that matches this if specified. Wildcards specified as * are allowed. Case insensitive."
-msgstr "Belirtilmişse, yalnızca bu ile eşleşen bir yola sahip belgeler işlenecektir. * olarak belirtilen joker karakterlere izin verilir. Büyük/küçük harf duyarlı değildir."
+msgstr "Yalnızca belirtilen yola uyan belgeleri kullanın. * ile belirtilen joker karakterlere izin verilir. Büyük/küçük harf duyarlılığı yoktur."
 
 #: documents/models.py:1316
 msgid "filter filename"
-msgstr "dosya adını süz"
+msgstr "dosya adına göre filtrele"
 
 #: documents/models.py:1321 paperless_mail/models.py:200
 msgid "Only consume documents which entirely match this filename if specified. Wildcards such as *.pdf or *invoice* are allowed. Case insensitive."
-msgstr "Yalnızca belirtilmişse bu dosya adıyla tamamen eşleşen belgeleri tüketin. *.pdf veya *fatura* gibi joker karakterlere izin verilir. BÜYÜK/küçük harf duyarsızdır."
+msgstr "Yalnızca belirtilen dosya adıyla tamamen eşleşen belgeleri işleyin. *.pdf veya *.fatura* gibi joker karakterlere izin verilir. Büyük/küçük harf duyarlılığı yoktur."
 
 #: documents/models.py:1332
 msgid "filter documents from this mail rule"
@@ -955,7 +955,7 @@ msgstr "bu posta kuralından belgeleri filtrele"
 
 #: documents/models.py:1348
 msgid "has these tag(s)"
-msgstr "bu etiket(ler) e sahiptir"
+msgstr "bu etiket(ler) e sahip"
 
 #: documents/models.py:1355
 msgid "has all of these tag(s)"
@@ -963,7 +963,7 @@ msgstr "bu etiket veya etiketlerine sahip"
 
 #: documents/models.py:1362
 msgid "does not have these tag(s)"
-msgstr "bu etiket veya etiketlerine sahip değil"
+msgstr "bu etiket(ler) e sahip değil"
 
 #: documents/models.py:1370
 msgid "has this document type"
@@ -971,7 +971,7 @@ msgstr "bu doküman tipindedir"
 
 #: documents/models.py:1377
 msgid "has one of these document types"
-msgstr ""
+msgstr "bu doküman türlerinden birisi var"
 
 #: documents/models.py:1384
 msgid "does not have these document type(s)"
@@ -979,7 +979,7 @@ msgstr "bu belge tür veya türlerine sahip değil"
 
 #: documents/models.py:1392
 msgid "has this correspondent"
-msgstr "bu muhatap var"
+msgstr "buna karşılık gelen"
 
 #: documents/models.py:1399
 msgid "does not have these correspondent(s)"
@@ -987,7 +987,7 @@ msgstr "bu muhatablara sahip değil"
 
 #: documents/models.py:1406
 msgid "has one of these correspondents"
-msgstr ""
+msgstr "karşılık gelenlerden birisi var"
 
 #: documents/models.py:1414
 msgid "has this storage path"
@@ -995,7 +995,7 @@ msgstr "bu depolama yoluna sahip"
 
 #: documents/models.py:1421
 msgid "has one of these storage paths"
-msgstr ""
+msgstr "depolama dizinlerinden birisi var"
 
 #: documents/models.py:1428
 msgid "does not have these storage path(s)"
@@ -1055,7 +1055,7 @@ msgstr "iş akışı tetikleyicileri"
 
 #: documents/models.py:1491
 msgid "email subject"
-msgstr "e-posta konusu"
+msgstr "eposta konusu"
 
 #: documents/models.py:1495
 msgid "The subject of the email, can include some placeholders, see documentation."
@@ -1063,11 +1063,11 @@ msgstr "E-postanın konusu, bazı yer tutucular içerebilir, belgelere bakın."
 
 #: documents/models.py:1501
 msgid "email body"
-msgstr "e-posta gövdesi"
+msgstr "e posta içeriği"
 
 #: documents/models.py:1504
 msgid "The body (message) of the email, can include some placeholders, see documentation."
-msgstr "E-postanın konusu, bazı yer tutucular içerebilir, belgelere bakın."
+msgstr "E postanın gövdesi (mesajı) bazı yer tutucular içerebilir, dokümantasyonu inceleyin."
 
 #: documents/models.py:1510
 msgid "emails to"
@@ -1143,11 +1143,11 @@ msgstr "Webhook"
 
 #: documents/models.py:1596
 msgid "Password removal"
-msgstr ""
+msgstr "Parola kaldırma"
 
 #: documents/models.py:1600
 msgid "Move to trash"
-msgstr ""
+msgstr "Çöp kutusuna taşı"
 
 #: documents/models.py:1604
 msgid "Workflow Action Type"
@@ -1292,11 +1292,11 @@ msgstr "webhook"
 
 #: documents/models.py:1832
 msgid "passwords"
-msgstr ""
+msgstr "parolalar"
 
 #: documents/models.py:1836
 msgid "Passwords to try when removing PDF protection. Separate with commas or new lines."
-msgstr ""
+msgstr "PDF koruması kaldırırken denenecek parolalar. Virgül veya yeni satır ile ayırın."
 
 #: documents/models.py:1841
 msgid "workflow action"
@@ -1338,51 +1338,51 @@ msgstr "iş akışı çalıştırma"
 msgid "workflow runs"
 msgstr "iş akışı çalıştırma"
 
-#: documents/serialisers.py:522 documents/serialisers.py:874
-#: documents/serialisers.py:2776 documents/views.py:299 documents/views.py:2558
+#: documents/serialisers.py:521 documents/serialisers.py:873
+#: documents/serialisers.py:2767 documents/views.py:299 documents/views.py:2555
 #: paperless_mail/serialisers.py:155
 msgid "Insufficient permissions."
-msgstr ""
+msgstr "Yetersiz izin."
 
-#: documents/serialisers.py:710
+#: documents/serialisers.py:709
 msgid "Invalid color."
 msgstr "Geçersiz renk."
 
-#: documents/serialisers.py:2248
+#: documents/serialisers.py:2244
 #, python-format
 msgid "File type %(type)s not supported"
 msgstr "Dosya türü %(type)s desteklenmiyor"
 
-#: documents/serialisers.py:2292
+#: documents/serialisers.py:2288
 #, python-format
 msgid "Custom field id must be an integer: %(id)s"
 msgstr "%(id)s özel alan numarası tam sayı olmalıdır"
 
-#: documents/serialisers.py:2299
+#: documents/serialisers.py:2295
 #, python-format
 msgid "Custom field with id %(id)s does not exist"
 msgstr "%(id)s numaralı özel alan mevcut değil"
 
-#: documents/serialisers.py:2316 documents/serialisers.py:2326
+#: documents/serialisers.py:2312 documents/serialisers.py:2322
 msgid "Custom fields must be a list of integers or an object mapping ids to values."
 msgstr "Özel alanlar bir tam sayı olarak veya bir nesne haritası numaraları olmalıdır."
 
-#: documents/serialisers.py:2321
+#: documents/serialisers.py:2317
 msgid "Some custom fields don't exist or were specified twice."
 msgstr "Bazı õzel alan numaraları mevcut değil yada iki kez tanımlanmıș."
 
-#: documents/serialisers.py:2468
+#: documents/serialisers.py:2464
 msgid "Invalid variable detected."
 msgstr "Geçersiz değişken algılandı."
 
-#: documents/serialisers.py:2832
+#: documents/serialisers.py:2823
 msgid "Duplicate document identifiers are not allowed."
-msgstr ""
+msgstr "Doküman kimliği çakışmasına izin verilmiyor."
 
-#: documents/serialisers.py:2862 documents/views.py:4517
+#: documents/serialisers.py:2853 documents/views.py:4509
 #, python-format
 msgid "Documents not found: %(ids)s"
-msgstr ""
+msgstr "Dosyalar bulunamadı: %(ids)s"
 
 #: documents/templates/account/account_inactive.html:5
 msgid "Paperless-ngx account inactive"
@@ -1422,7 +1422,7 @@ msgstr "Lütfen oturum açın."
 
 #: documents/templates/account/login.html:12
 msgid "Don't have an account yet?"
-msgstr ""
+msgstr "Hesabınız yok mu?"
 
 #: documents/templates/account/login.html:12
 #: documents/templates/account/signup.html:43
@@ -1518,11 +1518,11 @@ msgstr "Şifre sıfırlama tamamlandı."
 
 #: documents/templates/account/password_reset_from_key_done.html:14
 msgid "Your new password has been set. You can now"
-msgstr ""
+msgstr "Parolanız güncellendi. Artık"
 
 #: documents/templates/account/password_reset_from_key_done.html:14
 msgid "log in"
-msgstr ""
+msgstr "giriş yapabilirsiniz"
 
 #: documents/templates/account/signup.html:5
 msgid "Paperless-ngx sign up"
@@ -1530,7 +1530,7 @@ msgstr "Paperless-ngx kaydolun"
 
 #: documents/templates/account/signup.html:11
 msgid "Already have an account?"
-msgstr ""
+msgstr "Hesabınız var mı?"
 
 #: documents/templates/account/signup.html:19
 msgid "Note: This is the first user account for this installation and will be granted superuser privileges."
@@ -1588,11 +1588,11 @@ msgstr "Paperless-ngx sosyal hesap giriş"
 
 #: documents/templates/socialaccount/authentication_error.html:10
 msgid "An error occurred while attempting to login via your social network account. Back to the"
-msgstr ""
+msgstr "Sosyal medya hesabınızla giriş yapmaya çalışırken bir hata oluştu. Geri dönün"
 
 #: documents/templates/socialaccount/authentication_error.html:10
 msgid "login page"
-msgstr ""
+msgstr "giriş sayfası"
 
 #: documents/templates/socialaccount/login.html:11
 #, python-format
@@ -1635,36 +1635,36 @@ msgstr "URI şeması ‘{parts.scheme}’ izin verilmez. İzin verilen şemalar:
 msgid "Unable to parse URI {value}"
 msgstr "URI {value} işlenemiyor"
 
-#: documents/views.py:292 documents/views.py:2555
+#: documents/views.py:292 documents/views.py:2552
 msgid "Invalid more_like_id"
-msgstr ""
+msgstr "Geçersiz more_like_id"
 
-#: documents/views.py:1567
+#: documents/views.py:1566
 msgid "Invalid AI configuration."
-msgstr ""
+msgstr "Geçersiz yapay zeka konfigürasyonu."
 
-#: documents/views.py:1576
+#: documents/views.py:1575
 msgid "AI backend request timed out."
-msgstr ""
+msgstr "Yapay zeka isteği zaman aşımına uğradı."
 
-#: documents/views.py:2380 documents/views.py:2701
+#: documents/views.py:2377 documents/views.py:2698
 msgid "Specify only one of text, title_search, query, or more_like_id."
-msgstr ""
+msgstr "Yalnızca bir metin, title_search, sorgu veya more_like_id"
 
-#: documents/views.py:4529
+#: documents/views.py:4522
 #, python-format
 msgid "Insufficient permissions to share document %(id)s."
-msgstr ""
+msgstr "%(id)s dosyasını paylaşmak için yetkiniz yok."
 
-#: documents/views.py:4575
+#: documents/views.py:4568
 msgid "Bundle is already being processed."
-msgstr ""
+msgstr "Paket zaten işlemede."
 
-#: documents/views.py:4636
+#: documents/views.py:4629
 msgid "The share link bundle is still being prepared. Please try again later."
 msgstr ""
 
-#: documents/views.py:4646
+#: documents/views.py:4639
 msgid "The share link bundle is unavailable."
 msgstr ""
 
@@ -1694,7 +1694,7 @@ msgstr "pdfa-3"
 
 #: paperless/models.py:39 paperless/models.py:50
 msgid "auto"
-msgstr ""
+msgstr "otomatik"
 
 #: paperless/models.py:40
 msgid "force"
@@ -1706,7 +1706,7 @@ msgstr "ileri al"
 
 #: paperless/models.py:42
 msgid "off"
-msgstr ""
+msgstr "kapalı"
 
 #: paperless/models.py:51
 msgid "always"
@@ -1750,15 +1750,15 @@ msgstr "CMYK"
 
 #: paperless/models.py:78 paperless/models.py:88
 msgid "OpenAI-compatible"
-msgstr ""
+msgstr "OpenAI uyumlu"
 
 #: paperless/models.py:79
 msgid "Huggingface"
-msgstr ""
+msgstr "HuggingFace"
 
 #: paperless/models.py:80 paperless/models.py:89
 msgid "Ollama"
-msgstr ""
+msgstr "Ollama"
 
 #: paperless/models.py:98
 msgid "Sets the output PDF type"
@@ -1778,7 +1778,7 @@ msgstr ""
 
 #: paperless/models.py:131
 msgid "Controls archive file generation"
-msgstr ""
+msgstr "Arşivlenmiş dosya oluşturmasını kontrol eder"
 
 #: paperless/models.py:139
 msgid "Sets image DPI fallback value"
@@ -1866,11 +1866,11 @@ msgstr "Etiket barkod eşleşmesini ayarlar"
 
 #: paperless/models.py:285
 msgid "Enables splitting on tag barcodes"
-msgstr ""
+msgstr "Etiket barkodlarında ayırmayı sağlar"
 
 #: paperless/models.py:294
 msgid "Enables AI features"
-msgstr ""
+msgstr "Yapay zeka özelliklerini etkinleştirir"
 
 #: paperless/models.py:300
 msgid "Sets the LLM embedding backend"
